@@ -24,9 +24,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data files (optional - uncomment if you don't want to commit data.csv)
-# data.csv
-
 # Temporary files
 *.tmp
 *.log
