@@ -121,7 +121,7 @@ WHERE UnitPrice > 10000;
 
 ---
 
-## Check 4: Consistency - Invoice Date Format and Range Validation
+## Check 4: Date Validation, InvoiceNo/Date Matching Validation
 
 **What it verifies:**  
 Ensures invoice dates are in a valid format, within a reasonable business date range (not in the future, not before business inception), and that the date format is consistent across all records. Also checks that orders with the same InvoiceNo have consistent dates (allowing up to 1 minute difference).

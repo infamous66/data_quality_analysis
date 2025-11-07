@@ -45,7 +45,7 @@ This check detects records with invalid unit prices that could significantly imp
 
 ---
 
-### Check 4: Consistency - Invoice Date Format and Range Validation
+### Check 4: Date Validation, InvoiceNo/Date Matching Validation
 **Severity Level:** CRITICAL  
 **Data Quality Dimension:** Consistency / Timeliness
 
